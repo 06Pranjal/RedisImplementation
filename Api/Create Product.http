@@ -1,0 +1,12 @@
+### POST request to server
+
+POST http://localhost:8080/api/products
+Content-Type: application/json
+Accept: application/json
+
+{
+  "name": "Asus Vivobook 6x",
+  "description": "Asus Laptop",
+  "price": 90000.00,
+  "stockQuantity": 20
+}

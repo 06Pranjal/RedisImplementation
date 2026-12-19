@@ -1,0 +1,4 @@
+### DELETE- delete a String in Redis
+
+DELETE http://localhost:8080/api/redis/string/student%3Aname
+Accept: text/plain

@@ -1,0 +1,4 @@
+### POST - Store a String in Redis
+
+POST http://localhost:8080/api/redis/string?key=student%3Aname&value=John
+Accept: text/plain

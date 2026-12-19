@@ -1,0 +1,4 @@
+### GET- Get a String in Redis
+
+GET http://localhost:8080/api/redis/string/student%3Aname
+Accept: text/plain
